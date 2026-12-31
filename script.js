@@ -1479,6 +1479,6 @@ function checkReducedMotion() {
 // ========================================
 console.log(
     '%c Youssef Merimi — Traductor Profesional \n%c Especializacion: Videojuegos & Software\n\n Contacto: youssef.merimi82@gmail.com\n ',
-    'color: #8d86f7; font-size: 16px; font-weight: bold;',
-    'color: #8d86f7; font-size: 12px;'
+    'color: #2ec4cc; font-size: 16px; font-weight: bold;',
+    'color: #2ec4cc; font-size: 12px;'
 );
